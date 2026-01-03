@@ -2,14 +2,14 @@
 #include <PubSubClient.h>  // Download and install this library first from: https://www.arduinolibraries.info/libraries/pub-sub-client
 #include <WiFiClient.h>
 
-#define SSID_NAME "DIY Tech Knowledge"              // Your Wifi Network name
-#define SSID_PASSWORD "Diy@123499"      // Your Wifi network password
+#define SSID_NAME "SSID"              // Your Wifi Network name
+#define SSID_PASSWORD "PASS"      // Your Wifi network password
 #define MQTT_BROKER "smartnest.cz"         // Broker host
 #define MQTT_PORT 1883                     // Broker port
-#define MQTT_USERNAME "diytech"           // Username from Smartnest
-#define MQTT_PASSWORD "6cbb47cc72d63350bc4cfec2dbb68b6c"           // Password from Smartnest (or API key)
-#define MQTT_CLIENT "689ec37ae1178c78bc78929b"            // Device Id from smartnest
-#define FIRMWARE_VERSION "Example-switch"  // Custom name for this program
+#define MQTT_USERNAME "xxxx"           // Username from Smartnest
+#define MQTT_PASSWORD "xxxxxx"           // Password from Smartnest (or API key)
+#define MQTT_CLIENT "xxxxxxx"            // Device Id from smartnest
+#define FIRMWARE_VERSION "Switch"  // Custom name for this program
 
 WiFiClient espClient;
 PubSubClient client(espClient);
